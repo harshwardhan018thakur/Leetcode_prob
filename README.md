@@ -234,5 +234,6 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0185-department-top-three-salaries](https://github.com/harshwardhan018thakur/Leetcode_prob/tree/master/0185-department-top-three-salaries) |
 | [1070-product-sales-analysis-iii](https://github.com/harshwardhan018thakur/Leetcode_prob/tree/master/1070-product-sales-analysis-iii) |
 | [1174-immediate-food-delivery-ii](https://github.com/harshwardhan018thakur/Leetcode_prob/tree/master/1174-immediate-food-delivery-ii) |
+| [1321-restaurant-growth](https://github.com/harshwardhan018thakur/Leetcode_prob/tree/master/1321-restaurant-growth) |
 | [1934-confirmation-rate](https://github.com/harshwardhan018thakur/Leetcode_prob/tree/master/1934-confirmation-rate) |
 <!---LeetCode Topics End-->
